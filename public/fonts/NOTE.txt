@@ -1,0 +1,1 @@
+Fonts (Space Grotesk, Manrope, IBM Plex Mono; SIL OFL 1.1) come from the @fontsource packages and are bundled into dist/ by the build.

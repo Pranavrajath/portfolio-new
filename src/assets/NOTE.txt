@@ -1,0 +1,1 @@
+Put imported (bundled) assets here. Public files live in /public.

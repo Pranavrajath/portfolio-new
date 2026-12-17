@@ -1,0 +1,1 @@
+Intentionally empty: every 3D object is built in code (src/three/objects.jsx). Put licensed .glb files here if you add any.
